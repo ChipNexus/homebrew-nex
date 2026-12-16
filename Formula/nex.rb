@@ -1,11 +1,11 @@
 class Nex < Formula
     desc "NEX CLI"
     homepage "https://chipnexus.ai/"
-    version "5.89.11"
+    version "5.95.2"
     license "Proprietary"
     
-    SHA256_MACOS = "f480d62d9526d40997cec6046895f7cab5369488edd0aa8c8c2edf49445b62e4"
-    SHA256_LINUX = "f362e12d124ce110f1e7d33ab18ddd501c750fa7b05d3fbb112d6f3d526aaacf"
+    SHA256_MACOS = "305806f6415fa6a2b6f6942072b0a73d49adb95d5d1b6cdc5d199d79237611a0"
+    SHA256_LINUX = "44e50c067fb19f7970baba280e27a7aaae1bd8dde4f6e7c806bfdac8ceb0007b"
 
     on_macos do
         on_arm do
